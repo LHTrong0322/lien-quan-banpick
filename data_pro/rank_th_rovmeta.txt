@@ -1,6 +1,6 @@
-# Nguồn: rovmeta.com/tier-list — tier rank máy chủ Thái (patch 1.64, tự cập nhật 13/11/2026). S = nhóm S+ trên trang
-S:Aya,Butterfly,Paine,Nakroth,Stuart,Eland'orr,Bonnie,Florentino,Violet,Liliana,Yan,Bijan,Yue,Yena,Zata,Billow,Capheny
-A:Zip,Erin,Richter,Sinestrea,Kriknak,Slimz,Xeniel,Tulen,Brunhilda,Y'bneth,Zephys,Ignis,Ilumia,Ormarr,Dirak,Ming,Kil'Groth,Bolt Baron,Zuka,Lu Bu,Dolia,Tachi,Teeri,Raz,Krixi,Baldum,Veres,Goverra,Rouie,Qi,Maloch,Rourke,Elsu,Krizzix,Allain,Helen,Bright,Heino,Grakk,Quillen,Fennik,Aleister,The Flash,Dextra,Diao Chan,Amily,Lumburr,Ryoma,Omen,Charlotte,Biron,Iggy
-B:Marja,Tel'Annas,Mina,Yorn,Kaine,Arduin,Wisp,Evita,Dyadia,Superman,Flowborn,Payna,Mortos,Azzen'Ka,Volkath,Thorne,Lauriel,Skud,Moren,Mganga,Airi,Ata,Arthur,Murad,Valhein,Toro,Alice,Edras,Zill,Chaugnar,Laville
-C:Taara,Cresht,Sephera,Lindis,Zanis,Max,Tamyn,D'Arcy,Preyta,Veera,Roxie,Enzo,Wiro,Ishar,Errol,Arum,Omega,Wukong,Kahlii,Annette,Astrid,Jinnar,Natalya,Gildur,Aoi
-PRO:Keera TeeMee   Hayate Lorion Thane Wonder Woman
+# Nguồn: rovmeta.com/tier-list — tier rank máy chủ Thái (patch 1.64, tự cập nhật 23/11/2026). S = nhóm S+ trên trang
+S:Stuart,Aya,Eland'orr,Bonnie,Erin,Butterfly,Violet,Liliana,Yan,Bijan,Nakroth,Yue,Zip,Yena,Zata,Billow,Krixi,Wonder Woman,Paine,Capheny,Iggy
+A:Xeniel,Sinestrea,Zephys,Helen,Grakk,Brunhilda,Y'bneth,Ormarr,Dirak,Ming,Kil'Groth,Bolt Baron,Lu Bu,Slimz,Dolia,Richter,Kriknak,Maloch,Zuka,Bright,Tachi,Teeri,Raz,Baldum,Veres,Goverra,Rouie,Qi,Rourke,Elsu,Krizzix,Allain,Heino,Quillen,Fennik,Aleister,The Flash,Dextra,Tulen,Diao Chan,Ignis,Amily,Lumburr,Ilumia,Ryoma,Omen,Charlotte,Biron
+B:Flowborn,Airi,Skud,Valhein,Mortos,Thorne,Ata,Dyadia,Arduin,Wisp,Marja,Alice,Yorn,Kaine,Evita,Lauriel,Superman,Mina,Payna,Volkath,Moren,Mganga,Azzen'Ka,Arthur,Murad,Toro,Tel'Annas,Edras,Zill,Chaugnar,Laville
+C:Cresht,Taara,Wiro,Sephera,Tamyn,Preyta,Veera,Zanis,Max,Lindis,D'Arcy,Roxie,Enzo,Errol,Ishar,Arum,Wukong,Omega,Kahlii,Annette,Astrid,Jinnar,Natalya,Aoi,Gildur
+PRO:Keera TeeMee Hayate Lorion Thane Florentino
