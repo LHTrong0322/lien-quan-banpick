@@ -1,6 +1,6 @@
-# Nguồn: rovmeta.com/tier-list — tier rank máy chủ Thái (patch 1.64, tự cập nhật 23/11/2026). S = nhóm S+ trên trang
-S:Stuart,Aya,Eland'orr,Bonnie,Erin,Butterfly,Violet,Liliana,Yan,Bijan,Nakroth,Yue,Zip,Yena,Zata,Billow,Krixi,Wonder Woman,Paine,Capheny,Iggy
-A:Xeniel,Sinestrea,Zephys,Helen,Grakk,Brunhilda,Y'bneth,Ormarr,Dirak,Ming,Kil'Groth,Bolt Baron,Lu Bu,Slimz,Dolia,Richter,Kriknak,Maloch,Zuka,Bright,Tachi,Teeri,Raz,Baldum,Veres,Goverra,Rouie,Qi,Rourke,Elsu,Krizzix,Allain,Heino,Quillen,Fennik,Aleister,The Flash,Dextra,Tulen,Diao Chan,Ignis,Amily,Lumburr,Ilumia,Ryoma,Omen,Charlotte,Biron
-B:Flowborn,Airi,Skud,Valhein,Mortos,Thorne,Ata,Dyadia,Arduin,Wisp,Marja,Alice,Yorn,Kaine,Evita,Lauriel,Superman,Mina,Payna,Volkath,Moren,Mganga,Azzen'Ka,Arthur,Murad,Toro,Tel'Annas,Edras,Zill,Chaugnar,Laville
-C:Cresht,Taara,Wiro,Sephera,Tamyn,Preyta,Veera,Zanis,Max,Lindis,D'Arcy,Roxie,Enzo,Errol,Ishar,Arum,Wukong,Omega,Kahlii,Annette,Astrid,Jinnar,Natalya,Aoi,Gildur
-PRO:Keera TeeMee Hayate Lorion Thane Florentino
+# Nguồn: rovmeta.com/tier-list — tier rank máy chủ Thái (patch 1.64, tự cập nhật 30/11/2026). S = nhóm S+ trên trang
+S:Paine,Yue,Capheny,Bonnie,Liliana,Aya,Billow,Florentino,Nakroth,Yena,Violet,Zata,Eland'orr,Butterfly,Stuart,Bijan,Yan
+A:Ignis,The Flash,Y'bneth,Zuka,Dirak,Omen,Elsu,Teeri,Raz,Qi,Ming,Tulen,Quillen,Allain,Lu Bu,Goverra,Brunhilda,Ormarr,Krixi,Kil'Groth,Richter,Dextra,Rourke,Zip,Helen,Xeniel,Aleister,Lumburr,Fennik,Bright,Sinestrea,Ryoma,Baldum,Maloch,Diao Chan,Iggy,Zephys,Biron,Rouie,Krizzix,Dolia,Veres,Slimz,Heino,Grakk,Kriknak,Charlotte,Tachi,Ilumia,Erin,Amily,Bolt Baron
+B:Lauriel,Arthur,Thorne,Mina,Murad,Superman,Dyadia,Payna,Wisp,Marja,Ata,Yorn,Moren,Tel'Annas,Mganga,Flowborn,Volkath,Skud,Azzen'Ka,Edras,Kaine,Mortos,Valhein,Evita,Laville,Arduin,Airi,Alice,Zill,Chaugnar,Toro
+C:Kahlii,Ishar,Enzo,Wiro,Aoi,Zanis,Jinnar,Preyta,Roxie,Sephera,Astrid,Errol,Taara,Annette,Wukong,Natalya,D'Arcy,Cresht,Gildur,Veera,Omega,Max,Lindis,Arum,Tamyn
+PRO:TeeMee Hayate Thane Lorion Wonder Woman Keera
